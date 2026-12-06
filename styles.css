@@ -358,13 +358,13 @@ img, video {
 }
 
 .nav-accordion-group.is-open .nav-accordion-drawer {
-  max-height: 320px;
+  max-height: 360px;
   padding-top: 0.35rem;
 }
 
 @media (hover: hover) and (min-width: 961px) {
   .nav-accordion-group:hover .nav-accordion-drawer {
-    max-height: 320px;
+    max-height: 360px;
     padding-top: 0.35rem;
   }
   .nav-accordion-group:hover .nav-accordion-chevron {
@@ -511,6 +511,23 @@ img, video {
   position: relative;
 }
 
+.asset-frame-1x1 {
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+  background: var(--bg-surface);
+  border: 1px solid var(--accent-gold-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-gold);
+}
+
+.asset-frame-1x1 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .asset-frame-9x16,
 .media-9x16-frame {
   aspect-ratio: 9 / 16;
@@ -603,6 +620,10 @@ img, video {
   gap: 2.5rem;
   align-items: center;
   box-shadow: var(--shadow-elevated);
+}
+
+.spotlight-banner-1x1 {
+  grid-template-columns: 320px 1fr;
 }
 
 .card-index {
@@ -842,6 +863,7 @@ img, video {
 
   .hero-grid,
   .spotlight-banner,
+  .spotlight-banner-1x1,
   .grid-2,
   .grid-3 {
     grid-template-columns: 1fr;
