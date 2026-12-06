@@ -159,6 +159,7 @@ class HarrisonSidebar extends HTMLElement {
     const seriesItems = [
       { href: 'series-ai-cybersecurity.html', id: 'series-ai-cybersecurity.html', label: 'AI, Cyber & Resilience' },
       { href: 'series-substrate-simulation.html', id: 'series-substrate-simulation.html', label: 'Substrate Simulation' },
+      { href: 'publishing.html#everyday-ai-workflow', id: 'everyday-ai-workflow', label: 'Everyday AI Workflow (Soon)' },
       { href: 'https://harrisonaiagents.com/', id: 'ext-agents', label: 'Harrison AI Agents ↗', external: true },
       { href: 'https://harrisonaiagents.com/academy/', id: 'ext-academy', label: 'AI Agents Academy ↗', external: true }
     ];
@@ -313,7 +314,7 @@ class HarrisonFooterCTA extends HTMLElement {
   connectedCallback() {
     const isLight = document.documentElement.getAttribute('data-theme') === 'light';
     const heading = this.getAttribute('heading') || 'Advance Information Sovereignty & Strategic Arbitrage';
-    const subtext = this.getAttribute('subtext') || 'Explore our 10-volume strategic publishing catalog—featuring our newest releases, The Determinism Paradox and The Labyrinth, Part 4: The Ridge Home—deploy autonomous enterprise AI via Harrison AI Agents, or inquire about curated physical collectibles.';
+    const subtext = this.getAttribute('subtext') || 'Explore our 10-volume strategic publishing catalog—featuring our newest releases, The Determinism Paradox and The Labyrinth, Part 4: The Ridge Home, plus the upcoming Everyday AI Workflow Series—deploy autonomous enterprise AI via Harrison AI Agents, or inquire about curated physical collectibles.';
     const footerSocialHTML = buildSocialIconsHTML(isLight, 'footer-social-row');
 
     this.innerHTML = `
