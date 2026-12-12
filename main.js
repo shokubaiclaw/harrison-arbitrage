@@ -1,7 +1,7 @@
 /* ==========================================================================
    HARRISON ARBITRAGE LLC — GLOBAL WEB COMPONENTS & THEME MEDIA ENGINE (/main.js)
    Sidebar Architecture: Approach C (Compact Executive Sidebar)
-   Supports: All 9 Root HTML Pages + Multi-Brand 9:16, 1:1 & Social Asset Sync
+   Supports: All 9 Root HTML Pages + Multi-Brand 9:16, 1:1, Social & D&B Badge Sync
    ========================================================================== */
 
 /* Immediate Theme Restoration (Prevents Flash on Page Load) */
@@ -17,7 +17,7 @@ function getSocialIconPath(network, isLight, ext = 'jpg') {
 }
 
 /* Official Social Channels Builder (LinkedIn & Instagram Only) */
-function buildSocialIconsHTML(isLight, rowClass = 'sidebar-social-row') {
+function buildSocialIconsHTML(isLight, rowClass = 'sidebar-social-row', extraHTML = '') {
   const socials = [
     {
       network: 'LinkedIn',
@@ -52,7 +52,41 @@ function buildSocialIconsHTML(isLight, rowClass = 'sidebar-social-row') {
     `;
   }).join('');
 
-  return `<div class="${rowClass}" aria-label="Official Social Channels">${linksHTML}</div>`;
+  return `<div class="${rowClass}" aria-label="Official Social Channels">${linksHTML}${extraHTML}</div>`;
+}
+
+/* Isolated 80x80 Dun & Bradstreet Small Business Badge Builder (srcdoc-based for Global Injection) */
+function buildDnbBadgeHTML() {
+  const dnbScriptUrl =
+    'https://dunsregistered.dnb.com/SBB.js?duns=bbd9799c15b0e67b52cbfacaef9f854a&amp;ProfileURL=https://www.dnb.com/business-directory/company-profiles/harrison-arbitrage-llc.bbd9799c15b0e67b52cbfacaef9f854a?referrer=SmallBusinessBadge';
+
+  const srcDoc = [
+    '<!DOCTYPE html>',
+    '<html><head>',
+    '<base target="_blank">',
+    '<style>',
+    'html,body{margin:0;padding:0;overflow:hidden;background:transparent;}',
+    'iframe{border:0!important;background:transparent!important;width:300px!important;height:150px!important;transform:scale(0.62);transform-origin:top left;display:block;}',
+    '</style>',
+    '</head><body>',
+    `<script src="${dnbScriptUrl}" type="text/javascript"><\/script>`,
+    '</body></html>'
+  ].join('');
+
+  const escapedSrcDoc = srcDoc.replace(/"/g, '&quot;');
+
+  return `
+    <span class="footer-trust-divider" aria-hidden="true"></span>
+    <div class="footer-dnb-badge" aria-label="Dun &amp; Bradstreet Registered Small Business">
+      <iframe
+        class="footer-dnb-host"
+        title="Dun &amp; Bradstreet Small Business Registration Badge"
+        scrolling="no"
+        allowtransparency="true"
+        srcdoc="${escapedSrcDoc}">
+      </iframe>
+    </div>
+  `;
 }
 
 function syncThemeMediaAssets() {
@@ -315,7 +349,7 @@ class HarrisonFooterCTA extends HTMLElement {
     const isLight = document.documentElement.getAttribute('data-theme') === 'light';
     const heading = this.getAttribute('heading') || 'Advance Information Sovereignty & Strategic Arbitrage';
     const subtext = this.getAttribute('subtext') || 'Explore our 10-volume strategic publishing catalog—featuring our newest releases, The Determinism Paradox and The Labyrinth, Part 4: The Ridge Home, plus the upcoming Everyday AI Workflow Series—deploy autonomous enterprise AI via Harrison AI Agents, or inquire about curated physical collectibles.';
-    const footerSocialHTML = buildSocialIconsHTML(isLight, 'footer-social-row');
+    const footerSocialHTML = buildSocialIconsHTML(isLight, 'footer-social-row', buildDnbBadgeHTML());
 
     this.innerHTML = `
       <section class="cta-banner">
