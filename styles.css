@@ -789,7 +789,7 @@ img, video {
 }
 
 /* ==========================================================================
-   7B. OFFICIAL SOCIAL CHANNELS (STRICT 1:1 FRAMES • ZERO RED / ZERO BLUE)
+   7B. OFFICIAL SOCIAL CHANNELS & D&B BADGE (STRICT 1:1 FRAMES • ZERO RED / ZERO BLUE)
    ========================================================================== */
 .sidebar-social-row,
 .footer-social-row {
@@ -807,6 +807,7 @@ img, video {
   margin-top: 1.5rem;
   padding-top: 1.25rem;
   border-top: 1px solid var(--border-subtle);
+  flex-wrap: wrap;
 }
 
 .social-icon-link {
@@ -837,6 +838,35 @@ img, video {
 .footer-social-row .social-icon-img {
   width: 40px;
   height: 40px;
+}
+
+/* Subtle Divider Between Social Icons & D&B Registration Badge */
+.footer-trust-divider {
+  width: 1px;
+  height: 40px;
+  background: var(--border-subtle);
+  margin: 0 0.25rem;
+  flex-shrink: 0;
+}
+
+/* Compact, Transparent 80x80 D&B Small Business Badge Frame */
+.footer-dnb-badge {
+  width: 80px;
+  height: 80px;
+  overflow: hidden;
+  flex-shrink: 0;
+  position: relative;
+  line-height: 0;
+  background: transparent;
+}
+
+.footer-dnb-host {
+  width: 80px;
+  height: 80px;
+  border: 0;
+  background: transparent;
+  display: block;
+  overflow: hidden;
 }
 
 /* ==========================================================================
