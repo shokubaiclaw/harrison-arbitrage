@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Everyday AI Workflow Series | Harrison Arbitrage LLC</title>
+  <meta name="description" content="Explore the complete two-book Everyday AI Workflow Series by Kristopher Harrison—The Blank Box Problem (Book 1) and The Structured Skill Solution (Book 2)—launching January 2027 and aligned with Track 101 at the Harrison AI Academy." />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="main.js" defer></script>
+  <style>
+    /* Scoped Complete-Duology Showcase Primitives (Obsidian, Gold & Silver Only) */
+    .eaw-composite-frame {
+      aspect-ratio: 1 / 1;
+      max-width: 400px;
+      width: 100%;
+      margin: 0 auto;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--accent-gold-border);
+      background: var(--bg-surface);
+      box-shadow: var(--shadow-elevated);
+    }
+
+    .eaw-composite-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .eaw-book-header {
+      display: grid;
+      grid-template-columns: 165px 1fr;
+      gap: 1.4rem;
+      align-items: start;
+      margin-bottom: 1.25rem;
+    }
+
+    .eaw-book-header .asset-frame-book {
+      margin: 0;
+      max-width: 165px;
+      width: 100%;
+    }
+
+    .eaw-subtitle-line {
+      font-size: 0.92rem;
+      color: var(--accent-primary);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin: 0.35rem 0 0.75rem;
+    }
+
+    .eaw-pillar-list {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .eaw-pillar-list li {
+      padding: 0.75rem 0.95rem;
+      border-left: 2px solid var(--accent-primary);
+      background: var(--bg-surface);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-size: 0.92rem;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    .eaw-pillar-list li strong {
+      color: var(--text-primary);
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    .eaw-tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 0.85rem 0 1rem;
+    }
+
+    .eaw-tag-pill {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.3rem 0.65rem;
+      border-radius: var(--radius-sm);
+      background: var(--accent-gold-soft);
+      border: 1px solid var(--accent-gold-border);
+      color: var(--accent-primary);
+    }
+
+    .eaw-tag-pill-silver {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.3rem 0.65rem;
+      border-radius: var(--radius-sm);
+      background: var(--accent-silver-soft);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+    }
+
+    .eaw-step-list {
+      list-style: none;
+      padding: 0;
+      margin: 0.85rem 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .eaw-step-list li {
+      display: flex;
+      gap: 0.75rem;
+      align-items: baseline;
+      font-size: 0.92rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    .eaw-step-num {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-primary);
+      flex-shrink: 0;
+    }
+
+    .eaw-academy-box {
+      background: var(--bg-card);
+      border: 1px solid var(--accent-gold-border);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-gold);
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    @media (max-width: 960px) {
+      .eaw-book-header {
+        grid-template-columns: 1fr;
+      }
+      .eaw-book-header .asset-frame-book {
+        max-width: 210px;
+        margin: 0 auto;
+      }
+      .eaw-academy-box {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <harrison-sidebar></harrison-sidebar>
+
+    <main class="main-content">
+      <!-- ==================== SERIES 03 HERO (COMPLETE 2-BOOK DUOLOGY) ==================== -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="hero-kicker">Series // 03 • Complete 2-Book Duology • Launching January 2027</span>
+            <h1 class="hero-title">
+              Everyday AI <span class="gold-accent">Workflow Series.</span>
+            </h1>
+            <p class="hero-lead">
+              A complete, self-contained two-volume system written in plain English by 28-year cybersecurity and systems architecture veteran Kristopher Harrison. Built for everyday professionals, small business owners, educators, and home organizers, this duology replaces casual trial-and-error chatting with honest rules, clean reference files, and repeatable daily habits—requiring zero code and working inside Google Gemini, ChatGPT, Claude, or any standard consumer AI app.
+            </p>
+
+            <div class="quote-banner">
+              "Stop guessing in the blank box. Stop starting over from scratch. Build an everyday AI workflow that works in any app."
+            </div>
+
+            <div class="btn-group">
+              <a href="#complete-duology" class="btn btn-gold">Explore Both Volumes ↓</a>
+              <a
+                href="https://harrisonaiagents.com/academy/#syllabus-track-101"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-silver-outline"
+              >
+                Track 101 Academy Syllabus ↗
+              </a>
+              <a href="publishing.html" class="btn btn-silver-outline">← Back to Publishing Hub</a>
+            </div>
+          </div>
+
+          <div>
+            <div class="eaw-composite-frame">
+              <img
+                src="EAW-SERIES-LAUNCH_v1-Dual_Book_Composite_1x1.jpg"
+                alt="Everyday AI Workflow Complete Two-Book Set: The Blank Box Problem and The Structured Skill Solution"
+              />
+            </div>
+            <p class="theme-status-caption">
+              COMPLETE 2-BOOK SET // LAUNCHING JANUARY 2027
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== COMPLETE TWO-BOOK PROGRESSION (SIDE-BY-SIDE) ==================== -->
+      <section id="complete-duology" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Two Books • Zero Filler • One Complete System</span>
+            <h2 class="section-title">The Complete Two-Book Progression</h2>
+            <p class="section-subtitle">
+              Both volumes are complete and locked for their January 2027 Kindle and print release—designed to take you from reliable single prompts in Book 1 to a calm, repeatable daily workstation in Book 2.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <!-- BOOK 1: THE BLANK BOX PROBLEM -->
+            <article class="enterprise-card">
+              <div>
+                <div class="card-index">
+                  <span>BOOK 01 OF 02 // PHASE 1</span>
+                  <span class="card-badge">Coming Jan 2027</span>
+                </div>
+
+                <div class="eaw-book-header">
+                  <div class="asset-frame asset-frame-book">
+                    <img
+                      src="EAW-B01-Cover_v1-2x3.jpg"
+                      alt="The Blank Box Problem: Simple Rules and Fill-in-the-Blank Blueprints for Everyday AI Cover"
+                    />
+                  </div>
+                  <div>
+                    <h3 class="card-title" style="margin-top: 0;">The Blank Box Problem</h3>
+                    <p class="eaw-subtitle-line">
+                      Simple Rules and Fill-in-the-Blank Blueprints for Everyday AI
+                    </p>
+                    <p class="card-desc" style="margin-bottom: 0;">
+                      <strong>Stop staring at an empty chat box and hoping for the best.</strong> Casual chatting with a high-speed guessing machine triggers invented facts, drifting layouts, and pasted notes that hijack your rules. Book 1 installs plain-English boundaries that work on the first try.
+                    </p>
+                  </div>
+                </div>
+
+                <ul class="eaw-pillar-list">
+                  <li>
+                    <strong>Set Clear Roles &amp; Hard Rules</strong>
+                    Lock the AI into one job with the 4-Part Reliable Prompt System and a mandatory <code>[FACT MISSING]</code> honesty signal so it never invents warranties, dates, or numbers.
+                  </li>
+                  <li>
+                    <strong>Fence Pasted Notes &amp; Protect Privacy</strong>
+                    Separate instructions from raw emails and transcripts while keeping personal, family, student, and client names out of AI training and personal account memory.
+                  </li>
+                  <li>
+                    <strong>Lock Exact Layouts &amp; Tested Blueprints</strong>
+                    Match your real voice with 2-Example prompts, tame 30–40 page PDFs with Search-and-Pull Chains, and stress-test reusable blueprints with the 3-Step Trick Question Test.
+                  </li>
+                </ul>
+
+                <div class="meta-list">
+                  <div class="meta-item">
+                    <span class="meta-label">Core System</span>
+                    <span class="meta-value">4-Part Reliable Prompt System + 6-Point Daily Safety Checklist</span>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Academy Alignment</span>
+                    <span class="meta-value">Track 101 — Phase 1 (Week 1: Foundations &amp; Safe Prompting)</span>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Release Window</span>
+                    <span class="meta-value">January 2027 (Amazon Kindle &amp; Print • 8 Chapters)</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- [SWAP TO LIVE AMAZON KDP ASIN IN JAN 2027] -->
+              <div class="btn-group">
+                <a
+                  href="https://harrisonaiagents.com/academy/#syllabus-track-101"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-gold"
+                >
+                  Track 101 Phase 1 ↗
+                </a>
+                <a href="contact.html" class="btn btn-silver-outline">Launch Inquiries →</a>
+              </div>
+            </article>
+
+            <!-- BOOK 2: THE STRUCTURED SKILL SOLUTION -->
+            <article class="enterprise-card">
+              <div>
+                <div class="card-index">
+                  <span>BOOK 02 OF 02 // PHASE 2 • CAPSTONE</span>
+                  <span class="card-badge">Coming Jan 2027</span>
+                </div>
+
+                <div class="eaw-book-header">
+                  <div class="asset-frame asset-frame-book">
+                    <img
+                      src="EAW-B02-Cover_v1-2x3.jpg"
+                      alt="The Structured Skill Solution: Clean Notebooks and Fresh-Start Workflows for Repeatable AI Cover"
+                    />
+                  </div>
+                  <div>
+                    <h3 class="card-title" style="margin-top: 0;">The Structured Skill Solution</h3>
+                    <p class="eaw-subtitle-line">
+                      Clean Notebooks and Fresh-Start Workflows for Repeatable AI
+                    </p>
+                    <p class="card-desc" style="margin-bottom: 0;">
+                      <strong>You stopped guessing in the blank box. Now stop starting over from scratch.</strong> Long chat threads trigger Context Crowding and Memory Drift. Book 2 upgrades your blueprints into a calm, three-part daily workstation built for ongoing work.
+                    </p>
+                  </div>
+                </div>
+
+                <ul class="eaw-pillar-list">
+                  <li>
+                    <strong>Keep a Clean Reference Notebook</strong>
+                    Store permanent, sanitized facts, policies, and project rules outside the AI in plain-text folders—eliminating retyping fatigue with zero private names or IDs.
+                  </li>
+                  <li>
+                    <strong>Build Portable, Reusable Skill Guides</strong>
+                    Replace messy Prompt Graveyards with friction-proof Skill Guides featuring clean START/END copy-paste markers that run cleanly in any AI app.
+                  </li>
+                  <li>
+                    <strong>Run Fresh Scratchpads &amp; Multi-Day Handoffs</strong>
+                    Operate the Attach, Run, Promote, Close loop, end "Final_v2" file chaos, and carry week-long projects forward using clean Handoff Briefs in a Living Log.
+                  </li>
+                </ul>
+
+                <div class="meta-list">
+                  <div class="meta-item">
+                    <span class="meta-label">Core System</span>
+                    <span class="meta-value">3-Layer Everyday Workstation + 4-Point Run #1 Friction Check</span>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Academy Alignment</span>
+                    <span class="meta-value">Track 101 — Phase 2 (Week 2: Workstation &amp; Reusable Skills)</span>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Standalone Ready</span>
+                    <span class="meta-value">January 2027 (Kindle &amp; Print • 8 Chapters + Appendix A Refresher)</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- [SWAP TO LIVE AMAZON KDP ASIN IN JAN 2027] -->
+              <div class="btn-group">
+                <a
+                  href="https://harrisonaiagents.com/academy/#syllabus-track-101"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-gold"
+                >
+                  Track 101 Phase 2 ↗
+                </a>
+                <a href="contact.html" class="btn btn-silver-outline">Launch Inquiries →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== THE UNIFIED SIX-TAG ARCHITECTURE ==================== -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">How Both Books Fit Together</span>
+            <h2 class="section-title">One Unified Plain-English System</h2>
+            <p class="section-subtitle">
+              Zero code, zero paid developer accounts, and zero app lock-in. Book 1 builds the four reliable prompt habits; Book 2 packages them into a repeatable three-layer workstation.
+            </p>
+          </div>
+
+          <div class="grid-2" style="margin-bottom: 1.75rem;">
+            <!-- Book 1 Architecture -->
+            <article class="enterprise-card">
+              <div>
+                <div class="card-index">
+                  <span>STAGE 01 // BOOK 1 FOUNDATION</span>
+                  <span class="card-badge-silver">Single Reliable Prompts</span>
+                </div>
+                <h3 class="card-title">The 4-Part Reliable Prompt System</h3>
+                <p class="card-desc">
+                  Four plain-English folder labels (with phone-friendly all-caps alternatives) separate your job instructions from raw notes so the AI stops guessing and locks your layout.
+                </p>
+                <div class="eaw-tag-row">
+                  <span class="eaw-tag-pill">&lt;ROLE&gt;</span>
+                  <span class="eaw-tag-pill">&lt;RULES&gt;</span>
+                  <span class="eaw-tag-pill">&lt;PASTED_NOTES&gt;</span>
+                  <span class="eaw-tag-pill">&lt;OUTPUT_FORMAT&gt;</span>
+                </div>
+                <ul class="eaw-step-list">
+                  <li>
+                    <span class="eaw-step-num">01</span>
+                    <span><strong>Assign &amp; Lock:</strong> Give the AI one narrow lane and require <code>[FACT MISSING]</code> whenever details are absent.</span>
+                  </li>
+                  <li>
+                    <span class="eaw-step-num">02</span>
+                    <span><strong>Fence &amp; Scrub:</strong> Isolate raw emails inside tags and replace real names with safe placeholders like <code>[CLIENT_A]</code> or <code>[STUDENT_1]</code>.</span>
+                  </li>
+                  <li>
+                    <span class="eaw-step-num">03</span>
+                    <span><strong>Format &amp; Verify:</strong> Control tone with 2-Example prompts, search long PDFs before summarizing, and pass the 3-Step Trick Question Test.</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Book 2 Architecture -->
+            <article class="enterprise-card">
+              <div>
+                <div class="card-index">
+                  <span>STAGE 02 // BOOK 2 UPGRADE</span>
+                  <span class="card-badge">3-Layer Everyday Workstation</span>
+                </div>
+                <h3 class="card-title">Clean Notebooks, Portable Skills &amp; Fresh Chats</h3>
+                <p class="card-desc">
+                  Keep every Book 1 safeguard intact while adding two reusable workspace containers so long projects stay organized across days, devices, and AI apps.
+                </p>
+                <div class="eaw-tag-row">
+                  <span class="eaw-tag-pill">&lt;NOTEBOOK_CONTEXT&gt;</span>
+                  <span class="eaw-tag-pill">&lt;SKILL_GUIDE&gt;</span>
+                  <span class="eaw-tag-pill-silver">Fresh Scratchpad Chat</span>
+                </div>
+                <ul class="eaw-step-list">
+                  <li>
+                    <span class="eaw-step-num">L1</span>
+                    <span><strong>Reference Notebooks:</strong> Permanent, sanitized background facts saved in your own folders—zero personal data, zero retyping.</span>
+                  </li>
+                  <li>
+                    <span class="eaw-step-num">L2</span>
+                    <span><strong>Portable Skill Guides:</strong> Your best roles, stable constraints, and layouts saved off-AI for Gemini, ChatGPT, or Claude.</span>
+                  </li>
+                  <li>
+                    <span class="eaw-step-num">L3</span>
+                    <span><strong>Scratchpad Loop:</strong> Attach, Run (Standard or Deep-Thinking Mode), Promote verified outputs to clean files, and Close the thread.</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- Three Built-In Safeguards -->
+          <div class="grid-3">
+            <article class="enterprise-card">
+              <div>
+                <div class="card-index">
+                  <span>SAFEGUARD // 01</span>
+                  <span class="card-badge-silver">Fail-Closed Honesty</span>
+                </div>
+                <h3 class="card-title">Mandatory [FACT MISSING] Lock</h3>
+                <p class="card-desc">
+                  Overrides the People-Pleaser Trap across both books. If a date, warranty, or rule is not in your attached notes, the AI flags the gap instead of inventing confident fiction.
+                </p>
+              </div>
+            </article>
+
+            <article class="enterprise-card">
+              <div>
+                <div class="card-index">
+                  <span>SAFEGUARD // 02</span>
+                  <span class="card-badge-silver">Privacy Hygiene</span>
+                </div>
+                <h3 class="card-title">3-Step Safe Placeholder Habit</h3>
+                <p class="card-desc">
+                  Separates model training from personal account memory using bracketed tokens and an off-AI Private Local Code Key—keeping client, student, and family details off third-party servers.
+                </p>
+              </div>
+            </article>
+
+            <article class="enterprise-card">
+              <div>
+                <div class="card-index">
+                  <span>SAFEGUARD // 03</span>
+                  <span class="card-badge-silver">Built-In QA</span>
+                </div>
+                <h3 class="card-title">Trick Question &amp; Friction Checks</h3>
+                <p class="card-desc">
+                  Every reusable blueprint and Skill Guide is stress-tested against omitted facts and bait details before live use, then tuned with a 2-minute Run #1 Friction Check.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== REAL-WORLD PERSONAS ACROSS ALL 16 CHAPTERS ==================== -->
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Grounded in Real Workdays • 16 Chapters Total</span>
+            <h2 class="section-title">Follow Three Everyday Practitioners End-to-End</h2>
+            <p class="section-subtitle">
+              Every chapter pairs plain-English rules with stacked "Broken Way vs. Reliable Way" examples across work, school, and home—built for laptops, iPhones, iPads, and Android devices.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <!-- Small Business -->
+            <article class="enterprise-card">
+              <div>
+                <div class="card-index">
+                  <span>TRACK // SMALL BUSINESS</span>
+                  <span class="card-badge-silver">Marcus Vance</span>
+                </div>
+                <h3 class="card-title">Small Business Owners</h3>
+                <p class="card-desc">
+                  Follow residential contractor Marcus Vance from his truck cab to Friday office hours—stopping invented warranty promises on client quotes, separating active remodel jobs cleanly, and sending direct, zero-hype updates without exposing homeowner details.
+                </p>
+              </div>
+            </article>
+
+            <!-- Educators -->
+            <article class="enterprise-card">
+              <div>
+                <div class="card-index">
+                  <span>TRACK // EDUCATION</span>
+                  <span class="card-badge-silver">Elena Morales</span>
+                </div>
+                <h3 class="card-title">Educators &amp; Team Leads</h3>
+                <p class="card-desc">
+                  Follow 8th-grade science teacher Elena Morales through 45-minute prep periods—blocking buried vendor promos in district memos, adapting readings, and planning multi-week units with Handoff Briefs while keeping student names and plans strictly private.
+                </p>
+              </div>
+            </article>
+
+            <!-- Home & Family -->
+            <article class="enterprise-card">
+              <div>
+                <div class="card-index">
+                  <span>TRACK // HOME &amp; FAMILY</span>
+                  <span class="card-badge-silver">Jennifer Lee</span>
+                </div>
+                <h3 class="card-title">Home &amp; Family Organizers</h3>
+                <p class="card-desc">
+                  Follow working parent and youth soccer manager Jennifer Lee—locking allergy-safe meal plans and grocery lists by store aisle, pulling exact rules from 32-page insurance booklets, and organizing family folders with clean, searchable filenames.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== WHERE TO START + ACADEMY TRACK 101 BRIDGE ==================== -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Self-Contained Set • Built for Immediate Use</span>
+            <h2 class="section-title">Reading Path &amp; Track 101 Academy Alignment</h2>
+            <p class="section-subtitle">
+              Read both books in order for the full transformation, or start directly with the volume that solves today's bottleneck.
+            </p>
+          </div>
+
+          <div class="grid-2" style="margin-bottom: 2rem;">
+            <article class="enterprise-card">
+              <div>
+                <div class="card-index">
+                  <span>READING GUIDE // START HERE</span>
+                  <span class="card-badge-silver">Book 1 First</span>
+                </div>
+                <h3 class="card-title">Open Book 1 First If…</h3>
+                <p class="card-desc">
+                  You want fast, trustworthy single-session outputs right away—stopping invented facts, locking your real tone, protecting private names, and pulling accurate answers from 30–40 page PDFs without writing a line of code.
+                </p>
+              </div>
+            </article>
+
+            <article class="enterprise-card">
+              <div>
+                <div class="card-index">
+                  <span>READING GUIDE // STANDALONE READY</span>
+                  <span class="card-badge-silver">Book 2 + Appendix A</span>
+                </div>
+                <h3 class="card-title">Open Book 2 Directly If…</h3>
+                <p class="card-desc">
+                  You already get decent single prompts, but endless chat threads, scattered folders, and multi-day projects keep breaking down. Appendix A gives standalone readers a 1-page quick refresher of Book 1's rules so you start with zero friction.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="eaw-academy-box">
+            <div>
+              <span class="eyebrow">Harrison AI Academy • Live Companion Curriculum</span>
+              <h3 class="card-title" style="font-size: 1.75rem; margin-top: 0.5rem;">
+                Aligned 1-to-1 With Track 101
+              </h3>
+              <p class="card-desc">
+                Both volumes serve as the official written progression for <strong>Tier 1 / Track 101: AI Prompt Engineering &amp; Workflow Mastery</strong>—a 2-week hybrid sprint awarding 4.0 CPE credits. Every print and Kindle copy also includes back-matter access to the free <strong>Track 101 Companion Starter Kit</strong> with ready-to-copy templates and printable 1-page checklists.
+              </p>
+              <div class="btn-group">
+                <a
+                  href="https://harrisonaiagents.com/academy/#syllabus-track-101"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-gold"
+                >
+                  View Track 101 Syllabus ↗
+                </a>
+                <a href="contact.html" class="btn btn-silver-outline">
+                  Bulk, Team &amp; Launch Inquiries →
+                </a>
+              </div>
+            </div>
+
+            <div class="meta-list" style="margin: 0;">
+              <div class="meta-item">
+                <span class="meta-label">Series Status</span>
+                <span class="meta-value">Complete 2-Book Duology (Books 1 &amp; 2)</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Launch Window</span>
+                <span class="meta-value">January 2027 (Kindle &amp; Print)</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Compatibility</span>
+                <span class="meta-value">Gemini, ChatGPT, Claude (Zero Code)</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Academy Credit</span>
+                <span class="meta-value">Track 101 (4.0 CPEs • 2-Week Sprint)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== GLOBAL FOOTER CTA ==================== -->
+      <harrison-footer-cta></harrison-footer-cta>
+    </main>
+  </div>
+</body>
+</html>
