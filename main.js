@@ -1,7 +1,7 @@
 /* ==========================================================================
    HARRISON ARBITRAGE LLC — GLOBAL WEB COMPONENTS & THEME MEDIA ENGINE (/main.js)
    Sidebar Architecture: Approach C (Compact Executive Sidebar)
-   Supports: All 11 Root HTML Pages + Multi-Brand 9:16, 1:1, Social & D&B Badge Sync
+   Supports: All 12 Root HTML Pages + Multi-Brand 9:16, 1:1, Social & D&B Badge Sync
    ========================================================================== */
 
 /* Immediate Theme Restoration (Prevents Flash on Page Load) */
@@ -194,6 +194,7 @@ class HarrisonSidebar extends HTMLElement {
       { href: 'series-ai-cybersecurity.html', id: 'series-ai-cybersecurity.html', label: 'AI, Cyber & Resilience' },
       { href: 'series-substrate-simulation.html', id: 'series-substrate-simulation.html', label: 'Substrate Simulation Universe' },
       { href: 'series-sovereign-protocol.html', id: 'series-sovereign-protocol.html', label: 'The Sovereign Protocol' },
+      { href: 'series-omega-protocol.html', id: 'series-omega-protocol.html', label: 'The Omega Protocol (Jan 2027)' },
       { href: 'series-everyday-ai-workflow.html', id: 'series-everyday-ai-workflow.html', label: 'Everyday AI Workflow (Soon)' },
       { href: 'https://harrisonaiagents.com/', id: 'ext-agents', label: 'Harrison AI Agents ↗', external: true },
       { href: 'https://harrisonaiagents.com/academy/', id: 'ext-academy', label: 'AI Agents Academy ↗', external: true }
