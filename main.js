@@ -1,7 +1,7 @@
 /* ==========================================================================
    HARRISON ARBITRAGE LLC — GLOBAL WEB COMPONENTS & THEME MEDIA ENGINE (/main.js)
    Sidebar Architecture: Approach C (Compact Executive Sidebar)
-   Supports: All 10 Root HTML Pages + Multi-Brand 9:16, 1:1, Social & D&B Badge Sync
+   Supports: All 11 Root HTML Pages + Multi-Brand 9:16, 1:1, Social & D&B Badge Sync
    ========================================================================== */
 
 /* Immediate Theme Restoration (Prevents Flash on Page Load) */
@@ -192,6 +192,7 @@ class HarrisonSidebar extends HTMLElement {
     /* 2. Expandable Series & Ecosystem Accordion Drawer */
     const seriesItems = [
       { href: 'series-ai-cybersecurity.html', id: 'series-ai-cybersecurity.html', label: 'AI, Cyber & Resilience' },
+      { href: 'series-substrate-simulation.html', id: 'series-substrate-simulation.html', label: 'Substrate Simulation Universe' },
       { href: 'series-sovereign-protocol.html', id: 'series-sovereign-protocol.html', label: 'The Sovereign Protocol' },
       { href: 'series-everyday-ai-workflow.html', id: 'series-everyday-ai-workflow.html', label: 'Everyday AI Workflow (Soon)' },
       { href: 'https://harrisonaiagents.com/', id: 'ext-agents', label: 'Harrison AI Agents ↗', external: true },
@@ -348,7 +349,7 @@ class HarrisonFooterCTA extends HTMLElement {
   connectedCallback() {
     const isLight = document.documentElement.getAttribute('data-theme') === 'light';
     const heading = this.getAttribute('heading') || 'Advance Information Sovereignty & Strategic Arbitrage';
-    const subtext = this.getAttribute('subtext') || 'Explore our 11-volume strategic publishing catalog—featuring our newest releases, The Determinism Paradox and The Labyrinth, Part 5: The Sovereign Family (Arc 1 Finale), plus the upcoming Everyday AI Workflow Series—deploy autonomous enterprise AI via Harrison AI Agents, or inquire about curated physical collectibles.';
+    const subtext = this.getAttribute('subtext') || 'Explore our 11-volume strategic publishing catalog—featuring The Determinism Paradox and The Labyrinth, Part 5: The Sovereign Family (Arc 1 Finale), plus our January 2027 4-book launch (The Omega Protocol Books 1–2 in the Substrate Simulation Universe and Everyday AI Workflow Books 1–2)—deploy autonomous enterprise AI via Harrison AI Agents, or inquire about curated physical collectibles.';
     const footerSocialHTML = buildSocialIconsHTML(isLight, 'footer-social-row', buildDnbBadgeHTML());
 
     this.innerHTML = `
@@ -358,6 +359,7 @@ class HarrisonFooterCTA extends HTMLElement {
         <p>${subtext}</p>
         <div class="btn-group" style="justify-content: center;">
           <a href="spotlight.html" class="btn btn-primary">📖 The Determinism Paradox →</a>
+          <a href="series-substrate-simulation.html" class="btn btn-silver-outline">Substrate Universe →</a>
           <a href="series-sovereign-protocol.html" class="btn btn-secondary">📖 The Labyrinth, Part 5 →</a>
           <a href="publishing.html" class="btn btn-secondary">Publishing Hub</a>
           <a href="brands.html" class="btn btn-secondary">Family of Brands</a>
