@@ -221,7 +221,7 @@ class HarrisonSidebar extends HTMLElement {
     /* 2. Expandable Series & Ecosystem Accordion Drawer */
     const seriesItems = [
       { href: 'series-ai-cybersecurity.html', id: 'series-ai-cybersecurity.html', label: 'AI, Cyber & Resilience' },
-      { href: 'series-substrate-simulation.html', id: 'series-substrate-simulation.html', label: 'Substrate Simulation Universe' },
+      { href: 'universe-substrate-simulation.html', id: 'universe-substrate-simulation.html', label: 'Substrate Simulation Universe' },
       { href: 'series-sovereign-protocol.html', id: 'series-sovereign-protocol.html', label: 'The Sovereign Protocol' },
       { href: 'series-omega-protocol.html', id: 'series-omega-protocol.html', label: 'The Omega Protocol (Jan 2027)' },
       { href: 'series-everyday-ai-workflow.html', id: 'series-everyday-ai-workflow.html', label: 'Everyday AI Workflow (Soon)' },
@@ -389,7 +389,7 @@ class HarrisonFooterCTA extends HTMLElement {
         <p>${subtext}</p>
         <div class="btn-group" style="justify-content: center;">
           <a href="spotlight.html" class="btn btn-primary">📖 The Determinism Paradox →</a>
-          <a href="series-substrate-simulation.html" class="btn btn-silver-outline">Substrate Universe →</a>
+          <a href="universe-substrate-simulation.html" class="btn btn-silver-outline">Substrate Universe →</a>
           <a href="series-sovereign-protocol.html" class="btn btn-secondary">📖 The Labyrinth, Part 5 →</a>
           <a href="publishing.html" class="btn btn-secondary">Publishing Hub</a>
           <a href="brands.html" class="btn btn-secondary">Family of Brands</a>
